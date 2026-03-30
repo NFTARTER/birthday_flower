@@ -1,0 +1,69 @@
+html, body {
+margin: 0;
+padding: 0;
+height: 100%;
+background-color: black;
+}
+#body {background-color:#222;}
+#wrap {
+    background-color: #fff;
+    width:440px; height:956px;
+    margin: 0 auto;
+    background-image:url(../images/bg1.png);
+    background-size:200% auto;/* w h */
+    /*  background-repeat:no-repeat; *//* 화면보다 이미지가 작을 때 */
+    background-position:right center;/* x y */
+    padding:100px 0 0 0 ;
+    text-align: center;
+}
+#wrap #title {
+    margin-bottom:30px;
+}
+#wrap #title p {
+    margin-bottom:15px;
+}
+#wrap #title h1 {}
+#wrap #title h1 span {
+    font-weight: 800;
+}
+#wrap #birthday_frm {}
+#wrap #birthday_frm > * {
+    margin: 0 auto;
+    display: block;
+}
+#wrap #birthday_frm input{
+    text-align:center;
+    width:100px;
+    margin: 15px auto;
+    color:#000;
+}
+#wrap #birthday_frm input::placeholder {color:#ccc;}
+#wrap #birthday_frm input:focus {border:2px solid #f0c;}
+#wrap #birthday_frm #user_year {
+    height: 32px;
+    border-radius: 8px;
+}
+#wrap #birthday_frm #user_month {
+    height: 32px;
+    border-radius: 8px;
+}
+#wrap #birthday_frm #user_day {
+    height: 32px;
+    border-radius: 8px;
+}
+#wrap #birthday_frm #birthday_btn {
+    margin-top: 30px;
+    width:190px; height: 55px;
+    background-color: rgb(51, 1, 51);
+    color: white;
+    font-weight: 300;
+    font-size: small;
+    border-radius: 15px;
+}
+#wrap #birthday_frm #birthday_btn:hover {background-color: #555;}
+#wrap .error_msg {
+    font-size: 0.75rem; color: #f00;
+    font-family:'맑은 고딕', sans-serif;
+    line-height: 2; font-weight: 600;
+    display: none;/* 초기 숨기기 */
+}

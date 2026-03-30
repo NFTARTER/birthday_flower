@@ -1,0 +1,61 @@
+body {
+    background-color: #222;
+}
+#wrap {
+    width:430px; height: 932px;
+    background-color: aliceblue;
+    margin: 0 auto;
+    background-image: url(../images/bg2.png);
+    text-align: center;
+    padding: 100px 0 0 0;
+}
+#wrap #title {
+    margin: 30px;
+}
+#wrap #title p {
+    padding: 10px;
+    font-family: pretendard;
+    font-size: x-large;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+#wrap #title p em {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: 600;
+}
+#wrap #title h1 {
+    font-family: 'MaruBuri-B', serif;
+}
+#wrap #title h1 em {
+    font-weight: 600;
+}
+#wrap #contents {}
+#wrap #contents p:nth-child(1) {
+    font-style: italic;
+    font-weight: 600;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-bottom: 20px ;
+}
+#wrap #contents .result {
+    margin-bottom: 40px;
+    line-height: 1.5;/* 행간 */
+}
+#wrap #contents .result span {
+    font-weight: 600;
+}
+#wrap #share_btn {
+    display: block;
+    margin: 0 auto;
+    width: 190px; height: 55px;
+    background-color: rgb(0, 66, 11);
+    color: aliceblue;
+    font-weight: 200;
+    font-size: small;
+    border-radius: 10px;
+    margin: 10px auto;
+}
+#wrap #share_btn:hover {background-color: rgb(65, 163, 90);}
+#wrap .back:hover{color: aliceblue;}
+#wrap .back {
+    font-size: small;
+    text-decoration: underline;
+}
